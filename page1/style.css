@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    background: radial-gradient(circle at top left,#5c003d,#12002d,#050816);
+    color: white;
+    padding: 50px;
+}
+
+
+
+
+.main{
+    width: 100%;
+}
+
+
+/* TOP */
+
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.top h1{
+    font-size: 38px;
+    font-weight: 500;
+}
+
+.top a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+
+
+
+.cards{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: center;
+}
+
+
+
+
+.card{
+    width: 270px;
+    padding: 18px;
+    border-radius: 28px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.4s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(200,100,255,0.4);
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid rgba(255,255,255,0.8);
+}
+
+
+
+
+.info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 18px;
+}
+
+.info h2{
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.info p{
+    font-size: 14px;
+    color: #ddd;
+}
+
+
+
+
+.card button{
+    width: 100%;
+    padding: 15px;
+    margin-top: 22px;
+    border-radius: 50px;
+    border: 2px solid #d26cff;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover{
+    background-color: #b84dff;
+    box-shadow: 0 0 20px #b84dff;
+}
+
+
+
+
+@media(max-width:900px){
+
+    .cards{
+        justify-content: center;
+    }
+}
+
+@media(max-width:600px){
+
+    body{
+        padding: 25px;
+    }
+
+    .top h1{
+        font-size: 28px;
+    }
+
+    .card{
+        width: 100%;
+    }
+}
